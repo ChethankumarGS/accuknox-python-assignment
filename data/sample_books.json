@@ -1,0 +1,8 @@
+{"docs": [
+  {"title": "Learning Python", "author_name": ["Mark Lutz"], "first_publish_year": 1999},
+  {"title": "Fluent Python", "author_name": ["Luciano Ramalho"], "first_publish_year": 2015},
+  {"title": "Python Crash Course", "author_name": ["Eric Matthes"], "first_publish_year": 2015},
+  {"title": "Automate the Boring Stuff with Python", "author_name": ["Al Sweigart"], "first_publish_year": 2015},
+  {"title": "Think Python", "author_name": ["Allen B. Downey"], "first_publish_year": 2012},
+  {"title": "", "author_name": ["No Title Row"], "first_publish_year": 2020}
+]}
